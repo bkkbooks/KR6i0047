@@ -33,11 +33,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6i0047_000.yaml, hash: 'sha256:fd0b9a65e35a87556eb397ad499038d46de5001ace565dd98d84f859552b6dec'}
-  - {seq: 1, filename: KR6i0047_001.yaml, hash: 'sha256:8571b039fa286612bc5f307ff94c79dcbc203df810f07483bc6f08bed92e74c5'}
+  - {seq: 0, filename: KR6i0047_000.yaml, hash: 'sha256:cf2a81547a4e6609c91403c18a45459b789566812eaafa2b28e24dbf2a1532c0'}
+  - {seq: 1, filename: KR6i0047_001.yaml, hash: 'sha256:047235b4f24008484587141ab87588847119cb539b1ef832e4698d09b24347d4'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0047_000.markers.yaml, hash: 'sha256:887e03cef63f290390948df0358a06d6814d0b1c1f98bce8a4bb13167fc7358a'}
-  - {seq: 1, role: markers, filename: assets/KR6i0047_001.markers.yaml, hash: 'sha256:6702f63dde9b2b0b94f796166bb6f84c246dee103195072c560bbaca7b27ffe8'}
+  - {seq: 0, role: markers, filename: assets/KR6i0047_000.markers.yaml, hash: 'sha256:cdd08122b794b1031b78dd8247efb310126e1221f048927dd862072f9352f965'}
+  - {seq: 1, role: markers, filename: assets/KR6i0047_001.markers.yaml, hash: 'sha256:2d1f41912f57f6ef8be9180ed0a418816efe2652d3ae5c69db196e2d983fdf3c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -69,7 +69,4 @@ table_of_contents:
   label: 佛說藥師如來本願經
   type: mulu
   level: 1
-hash: sha256:6c1af88d623a311d5d5edb9c799191ffa059a98a9f43d5ccb00eb6839b13dfa3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c81a80aebd0b9fc85732e6b670fea94af4050c49b0d4a21e376dde318186ce0c
