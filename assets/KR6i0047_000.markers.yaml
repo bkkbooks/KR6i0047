@@ -33,12 +33,14 @@ markers:
   - {type: punctuation, offset: 25, content: ，, id: KR6i0047_T_000-bkkpn21}
   - {type: punctuation, offset: 33, content: ；, id: KR6i0047_T_000-bkkpn22}
   - {type: line-break, offset: 34, content: '', id: KR6i0047_T_000-0401a06, ed: T, 'n': 0401a06}
+  - {type: substitution, offset: 41, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 44, content: ，, id: KR6i0047_T_000-bkkpn23}
   - {type: line-break, offset: 51, content: '', id: KR6i0047_T_000-0401a07, ed: T, 'n': 0401a07}
   - {type: punctuation, offset: 55, content: ；, id: KR6i0047_T_000-bkkpn24}
   - {type: punctuation, offset: 65, content: ，, id: KR6i0047_T_000-bkkpn25}
   - {type: line-break, offset: 68, content: '', id: KR6i0047_T_000-0401a08, ed: T, 'n': 0401a08}
   - {type: punctuation, offset: 75, content: ；, id: KR6i0047_T_000-bkkpn26}
+  - {type: substitution, offset: 80, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19653}}
   - {type: punctuation, offset: 84, content: ，, id: KR6i0047_T_000-bkkpn27}
   - {type: line-break, offset: 85, content: '', id: KR6i0047_T_000-0401a09, ed: T, 'n': 0401a09}
   - {type: punctuation, offset: 93, content: ；, id: KR6i0047_T_000-bkkpn28}
@@ -59,6 +61,7 @@ markers:
   - {type: punctuation, offset: 157, content: ，, id: KR6i0047_T_000-bkkpn36}
   - {type: punctuation, offset: 167, content: 。, id: KR6i0047_T_000-bkkpn37}
   - {type: line-break, offset: 169, content: '', id: KR6i0047_T_000-0401a14, ed: T, 'n': 0401a14}
+  - {type: substitution, offset: 172, original: 恒, replacement: 恆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20663}}
   - {type: punctuation, offset: 176, content: ，, id: KR6i0047_T_000-bkkpn38}
   - {type: punctuation, offset: 184, content: ；, id: KR6i0047_T_000-bkkpn39}
   - {type: line-break, offset: 186, content: '', id: KR6i0047_T_000-0401a15, ed: T, 'n': 0401a15}
@@ -74,6 +77,7 @@ markers:
   - {type: punctuation, offset: 240, content: 、, id: KR6i0047_T_000-bkkpn45}
   - {type: punctuation, offset: 245, content: ，, id: KR6i0047_T_000-bkkpn46}
   - {type: line-break, offset: 255, content: '', id: KR6i0047_T_000-0401a19, ed: T, 'n': 0401a19}
+  - {type: substitution, offset: 256, original: 舘, replacement: 館, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17344}}
   - {type: punctuation, offset: 261, content: 。, id: KR6i0047_T_000-bkkpn47}
   - {type: punctuation, offset: 269, content: ，, id: KR6i0047_T_000-bkkpn48}
   - {type: line-break, offset: 272, content: '', id: KR6i0047_T_000-0401a20, ed: T, 'n': 0401a20}
@@ -99,6 +103,7 @@ markers:
   - {type: variant, offset: 355, length: 58, content: '佛說藥師如來本願經
 
       新翻藥師經，大業十二年十二月八日，沙門慧矩等六人，於東都洛水南上林園譯出。此本最定，諸讀誦者願莫更疑，得罪不輕。', 宋: '', 元: '', 明: '', 宮: ''}
+  - {type: substitution, offset: 356, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: line-break, offset: 364, content: '', id: KR6i0047_T_000-0401a26, ed: T, 'n': 0401a26}
   - {type: xml-element, offset: 364, content: '', id: pT14p0401a2601, name: p, role: open, attrs: {'xml:id': pT14p0401a2601}}
   - {type: punctuation, offset: 369, content: ，, id: KR6i0047_T_000-bkkpn60}
@@ -117,4 +122,4 @@ markers:
   - {type: line-break, offset: 413, content: '', id: KR6i0047_T_000-0401b02, ed: T, 'n': 0401b02}
   body: []
   back: []
-hash: sha256:cdd08122b794b1031b78dd8247efb310126e1221f048927dd862072f9352f965
+hash: sha256:49e927ee511c18ad3b04f440f3b89e383108669950ea3888f4b7218e326cfac1
