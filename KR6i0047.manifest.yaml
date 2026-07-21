@@ -33,17 +33,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6i0047_000.yaml, hash: 'sha256:4a91085ff923043901a3ee4a97c8d16d52ee73a6f5b3a30e1c020669ec9352ce'}
+  - {seq: 0, filename: KR6i0047_000.yaml, hash: 'sha256:e1d66f7f4a01bdc3ec05ba6e895d4c02e7b14ab82fe4a948ca09eec58e42d783'}
   - {seq: 1, filename: KR6i0047_001.yaml, hash: 'sha256:be27bd756510b5a0a3fc3c2cbaf9b4e1e056bbc399f996f6179661e80ccf74e1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0047_000.markers.yaml, hash: 'sha256:49e927ee511c18ad3b04f440f3b89e383108669950ea3888f4b7218e326cfac1'}
+  - {seq: 0, role: markers, filename: assets/KR6i0047_000.markers.yaml, hash: 'sha256:cb90443c8dc1ce848a7d509c4ac24b594ae52b33589665577d31339ed83c4d1f'}
   - {seq: 1, role: markers, filename: assets/KR6i0047_001.markers.yaml, hash: 'sha256:e9ff376324aef0ed3c00abd4b7b67b6a9198ff56bf3fb0a2f61c225132fe6612'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6i0047_T_000-mulu-1
     span:
-    - front
+    - body
     - 7
     - 7
   label: 藥師如來本願功德經序
@@ -69,7 +69,7 @@ table_of_contents:
   label: 佛說藥師如來本願經
   type: mulu
   level: 1
-hash: sha256:0b99186b425256ea8f792ae69272df31ad2799ebef64c5756ac528b7921ff772
+hash: sha256:9bf7aa46b236bb610353d955a2468f2447bd18d4f082b7dddbfd1b15ba874e26
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
